@@ -77,7 +77,110 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "...": "Fields returned by the data source",
+  "results": [
+    {
+      "name": {
+        "suffix": "Jr.",
+        "full_name": "John Edward Shields, Jr.",
+        "last_name": "Shields",
+        "first_name": "John",
+        "middle_name": "Edward"
+      },
+      "source": {
+        "url": "https://www.padisciplinaryboard.org/for-the-public/find-attorney",
+        "name": "The Disciplinary Board of the Supreme Court of Pennsylvania"
+      },
+      "contact": {
+        "fax": "+1 555-0100",
+        "email": null,
+        "phone": "+1 555-0100",
+        "mobile": null,
+        "address": {
+          "zip": "06492",
+          "city": "Wallingford",
+          "full": "The Law Office of John E. Shields, Jr. Esq. LLC, 36 POMEROY AVE, Wallingford, CT 06492",
+          "state": "CT",
+          "county": "Out of State",
+          "country": "United States",
+          "country_code": "US",
+          "organization": "The Law Office of John E. Shields, Jr. Esq. LLC",
+          "street_lines": [
+            "36 POMEROY AVE"
+          ]
+        },
+        "website": null,
+        "other_phone": "+1 555-0100"
+      },
+      "license": {
+        "status": "Active",
+        "is_active": true,
+        "admission_date": "1985-11-22",
+        "admission_year": 1985
+      },
+      "bar_number": "45393",
+      "law_school": {
+        "name": null
+      },
+      "profile_url": "https://www.padisciplinaryboard.org/for-the-public/find-attorney/attorney-detail/45393",
+      "jurisdiction": "PA",
+      "disciplinary_district": "Out of State",
+      "has_public_discipline": false,
+      "professional_liability_insurance": "I do not maintain professional liability insurance pursuant to the provisions of Rule of Professional Conduct 1.4(c), but I do have private clients and/or potential exposure to malpractice actions. I am aware of my obligation to notify clients under Rule of Professional Conduct 1.4(c)."
+    },
+    {
+      "name": {
+        "suffix": "III",
+        "full_name": "Allan Jacob Aigeldinger, III",
+        "last_name": "Aigeldinger",
+        "first_name": "Allan",
+        "middle_name": "Jacob"
+      },
+      "source": {
+        "url": "https://www.padisciplinaryboard.org/for-the-public/find-attorney",
+        "name": "The Disciplinary Board of the Supreme Court of Pennsylvania"
+      },
+      "contact": {
+        "fax": "+1 555-0100",
+        "email": null,
+        "phone": "+1 555-0100",
+        "mobile": null,
+        "address": {
+          "zip": "19103-3149",
+          "city": "Philadelphia",
+          "full": "Law Offices of Craig A. Altman, PC, 19 S 21ST STREET, Philadelphia, PA 19103-3149",
+          "state": "PA",
+          "county": "Philadelphia",
+          "country": "United States",
+          "country_code": "US",
+          "organization": "Law Offices of Craig A. Altman, PC",
+          "street_lines": [
+            "19 S 21ST STREET"
+          ]
+        },
+        "website": null,
+        "other_phone": null
+      },
+      "license": {
+        "status": "Active",
+        "is_active": true,
+        "admission_date": "1994-11-21",
+        "admission_year": 1994
+      },
+      "bar_number": "72739",
+      "law_school": {
+        "name": null
+      },
+      "profile_url": "https://www.padisciplinaryboard.org/for-the-public/find-attorney/attorney-detail/72739",
+      "jurisdiction": "PA",
+      "disciplinary_district": "District 1",
+      "has_public_discipline": false,
+      "professional_liability_insurance": "I maintain, either individually or through my firm, professional liability insurance of at least $100,000 per occurrence and $300,000 in the aggregate per year as set forth in Rule of Professional Conduct 1.4(c)."
+    }
+  ],
+  "count": 135326,
+  "page": 1,
+  "page_size": 2,
+  "total_pages": 67663,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
