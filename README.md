@@ -44,7 +44,7 @@ Search every attorney registered in Pennsylvania by attorney ID, name, employer,
 
 - Endpoint: `GET https://api.dataguru.cc/api/v1/pennsylvania/attorneys`
 - Price: $0.001 per record returned ($1.00 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/pennsylvania-attorneys/
 - Documentation: https://dataguru.cc/documentation/pennsylvania-attorneys/
 
